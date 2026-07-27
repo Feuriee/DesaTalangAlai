@@ -1,0 +1,189 @@
+{
+  "desa": {
+    "nama": "Desa Talang Alai",
+    "kecamatan": "— Kecamatan —",
+    "kabupaten": "— Kabupaten —",
+    "provinsi": "Bengkulu",
+    "kodePos": "—",
+    "luasWilayah": "884,56",
+    "luasSatuan": "Hektar",
+    "tahunBerdiri": "—",
+    "koordinat": {
+      "lat": -3.959341,
+      "lng": 102.4594224
+    },
+    "kontak": {
+      "alamat": "Jl. Desa Talang Alai, Kecamatan —, Kabupaten —, Bengkulu",
+      "telepon": "(0736) —",
+      "email": "desatalangalai@gmail.com",
+      "jamPelayanan": "Senin – Jumat, 08.00 – 15.00 WIB"
+    },
+    "sosialMedia": {
+      "facebook": "#",
+      "instagram": "#",
+      "youtube": "#",
+      "twitter": "#"
+    }
+  },
+  "profil": {
+    "sejarah": "Desa Talang Alai terletak membentang dari barat ke timur dengan luas 884,56 Hektar dan dibelah oleh Sungai Sindur yang kaya dengan bebatuan dan tanah liat yang dinamakan tanah priuk. Desa Talang Alai beriklim tropis dengan mata pencaharian penduduk mayoritas di bidang perkebunan. Penduduk asli pribumi yang dulunya hanya berjumlah 20 KK dan terdiri dari 91 jiwa, pada Tahun 1971 diresmikan menjadi Dusun Tungku Tiga yang dipimpin oleh seorang Depati. Depati pertama bernama Ali Dira, Depati Kedua Sabhana, dan Depati Ketiga Jahudin. Pada Tahun 1983, dusun ini menjadi Desa Definitif yang diberi nama Desa Talang Alai dan dipimpin oleh seorang Kepala Desa. Kepala Desa pertama di Desa Talang Alai adalah A. Kasir. Pada Tahun 1984, Desa Talang Alai kedatangan warga baru dari wilayah PIR Plasma yang berjumlah 150 KK dengan jumlah jiwa pada saat itu 700 jiwa. Pada Tahun 2007, warga Dusun Sepaket yang berjumlah 75 KK dari 300 jiwa bergabung ke dalam satu wilayah Desa Talang Alai. Dengan terus bertambahnya pendatang dan angka kelahiran, maka pada Tahun 2018 penduduk Desa Talang Alai berjumlah 367 KK dan 1.243 jiwa. Batas wilayah: Utara - Desa Talang Sebaris, Timur - Desa Gunung Agung, Selatan - Desa Pedang Pelasan, Barat - Desa Lubuk Gilang.",
+    "visi": "Terwujudnya Desa Talang Alai yang Maju, Mandiri, Berbudaya, dan Berkelanjutan demi Kesejahteraan Masyarakat yang Berkeadilan.",
+    "misi": [
+      "Meningkatkan kualitas pelayanan publik yang prima dan transparan",
+      "Mengembangkan potensi sumber daya alam secara berkelanjutan",
+      "Memperkuat nilai-nilai budaya dan kearifan lokal masyarakat",
+      "Meningkatkan kualitas sumber daya manusia melalui pendidikan dan pelatihan",
+      "Mendorong pertumbuhan ekonomi berbasis UMKM dan potensi lokal",
+      "Membangun infrastruktur desa yang merata dan berkualitas"
+    ]
+  },
+  "statistik": {
+    "jumlahPenduduk": 1305,
+    "lakiLaki": 665,
+    "perempuan": 640,
+    "jumlahKK": 401,
+    "agama": {
+      "islam": 1279,
+      "nonMuslim": 26,
+      "nonMuslimKK": 6
+    }
+  },
+  "dusun": [
+    {
+      "id": 1,
+      "nama": "Dusun I",
+      "kadus": "Ali Bahmada",
+      "jumlahPenduduk": "—",
+      "jumlahKK": "—",
+      "deskripsi": "Deskripsi singkat mengenai Dusun I Desa Talang Alai."
+    },
+    {
+      "id": 2,
+      "nama": "Dusun II",
+      "kadus": "Eva Suci Hartanti",
+      "jumlahPenduduk": "—",
+      "jumlahKK": "—",
+      "deskripsi": "Deskripsi singkat mengenai Dusun II Desa Talang Alai."
+    },
+    {
+      "id": 3,
+      "nama": "Dusun III",
+      "kadus": "Hafidin Soleh",
+      "jumlahPenduduk": "—",
+      "jumlahKK": "—",
+      "deskripsi": "Deskripsi singkat mengenai Dusun III Desa Talang Alai."
+    },
+    {
+      "id": 4,
+      "nama": "Dusun IV",
+      "kadus": "Rengki Sapwan",
+      "jumlahPenduduk": "—",
+      "jumlahKK": "—",
+      "deskripsi": "Deskripsi singkat mengenai Dusun IV Desa Talang Alai."
+    }
+  ],
+  "budaya": [
+    {
+      "id": 1,
+      "nama": "Sekujang",
+      "kategori": "Seni Pertunjukan",
+      "deskripsi": "Sekujang adalah tradisi seni pertunjukan khas masyarakat Desa Talang Alai yang telah diwariskan secara turun-temurun. Pertunjukan ini menampilkan atraksi budaya yang memadukan unsur seni, musik tradisional, dan nilai-nilai kearifan lokal. Sekujang biasanya dilaksanakan dalam rangkaian perayaan hari besar atau acara adat desa.",
+      "gambar": "assets/images/budaya-sekujang.png"
+    },
+    {
+      "id": 2,
+      "nama": "Serapal Lanam",
+      "kategori": "Tradisi Pernikahan",
+      "deskripsi": "Serapal Lanam merupakan tradisi pernikahan adat yang masih dijaga kelestariannya oleh masyarakat Desa Talang Alai. Tradisi ini melibatkan serangkaian ritual adat yang kaya makna, mulai dari proses lamaran hingga resepsi pernikahan. Setiap tahapan memiliki simbolisme mendalam yang mencerminkan nilai gotong royong dan kebersamaan masyarakat.",
+      "gambar": "assets/images/budaya-pernikahan.png"
+    }
+  ],
+  "kegiatan": [
+    {
+      "id": 1,
+      "nama": "Gotong Royong",
+      "ikon": "fa-hands-helping",
+      "deskripsi": "Kegiatan bersih-bersih dan pembangunan fasilitas desa bersama seluruh warga masyarakat.",
+      "jadwal": "Setiap minggu pertama"
+    },
+    {
+      "id": 2,
+      "nama": "Posyandu",
+      "ikon": "fa-heartbeat",
+      "deskripsi": "Pelayanan kesehatan ibu dan anak secara rutin di setiap dusun untuk memantau tumbuh kembang balita.",
+      "jadwal": "Setiap bulan"
+    },
+    {
+      "id": 3,
+      "nama": "Musyawarah Desa",
+      "ikon": "fa-users",
+      "deskripsi": "Forum musyawarah warga untuk membahas rencana pembangunan dan pengambilan keputusan bersama.",
+      "jadwal": "Triwulan"
+    },
+    {
+      "id": 4,
+      "nama": "Pelatihan UMKM",
+      "ikon": "fa-store",
+      "deskripsi": "Pelatihan dan pembinaan usaha mikro kecil menengah untuk meningkatkan ekonomi warga desa.",
+      "jadwal": "Sesuai program"
+    },
+    {
+      "id": 5,
+      "nama": "PKK",
+      "ikon": "fa-female",
+      "deskripsi": "Pemberdayaan Kesejahteraan Keluarga untuk meningkatkan peran perempuan dalam pembangunan desa.",
+      "jadwal": "Setiap bulan"
+    },
+    {
+      "id": 6,
+      "nama": "Karang Taruna",
+      "ikon": "fa-volleyball-ball",
+      "deskripsi": "Organisasi kepemudaan yang aktif dalam kegiatan sosial, olahraga, dan pengembangan kreativitas pemuda desa.",
+      "jadwal": "Mingguan"
+    }
+  ],
+  "galeri": [
+    {
+      "id": 1,
+      "judul": "Gotong Royong Warga",
+      "kategori": "kegiatan",
+      "gambar": "assets/images/galeri-gotong-royong.png",
+      "deskripsi": "Kegiatan gotong royong masyarakat Desa Talang Alai"
+    },
+    {
+      "id": 2,
+      "judul": "Keindahan Alam Desa",
+      "kategori": "alam",
+      "gambar": "assets/images/galeri-alam.png",
+      "deskripsi": "Pemandangan alam Desa Talang Alai yang asri"
+    },
+    {
+      "id": 3,
+      "judul": "Kegiatan Posyandu",
+      "kategori": "kegiatan",
+      "gambar": "assets/images/galeri-posyandu.png",
+      "deskripsi": "Pelayanan kesehatan Posyandu di Desa Talang Alai"
+    },
+    {
+      "id": 4,
+      "judul": "Tradisi Sekujang",
+      "kategori": "budaya",
+      "gambar": "assets/images/budaya-sekujang.png",
+      "deskripsi": "Pertunjukan tradisi Sekujang khas Desa Talang Alai"
+    },
+    {
+      "id": 5,
+      "judul": "Kantor Desa",
+      "kategori": "desa",
+      "gambar": "assets/images/kantor-desa.png",
+      "deskripsi": "Kantor Kepala Desa Talang Alai"
+    },
+    {
+      "id": 6,
+      "judul": "Tradisi Serapal Lanam",
+      "kategori": "budaya",
+      "gambar": "assets/images/budaya-pernikahan.png",
+      "deskripsi": "Tradisi pernikahan adat Serapal Lanam"
+    }
+  ]
+}

@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Website Resmi Desa Talang Alai - Desa yang Maju, Mandiri, Berbudaya, dan Berkelanjutan di Provinsi Bengkulu." />
+  <meta name="keywords" content="Desa Talang Alai, Bengkulu, profil desa, pemerintah desa" />
+  <meta name="author" content="Pemerintah Desa Talang Alai" />
+  <meta property="og:title" content="Desa Talang Alai - Website Resmi" />
+  <meta property="og:description" content="Desa yang Maju, Mandiri, Berbudaya, dan Berkelanjutan" />
+  <meta property="og:type" content="website" />
+  <title>Desa Talang Alai | Website Resmi Pemerintah Desa</title>
+  <!-- Bootstrap 5 -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <!-- AOS -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <!-- GLightbox -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" />
+  <!-- Leaflet -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+<!-- LOADING SCREEN -->
+<div id="loading-screen" aria-hidden="true">
+  <div class="loading-logo">Desa <span>Talang Alai</span></div>
+  <div class="loading-bar"><div class="loading-bar-fill"></div></div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg sticky-top" id="mainNav" role="navigation" aria-label="Navigasi utama">
+  <div class="container">
+    <a class="navbar-brand" href="#beranda" aria-label="Beranda Desa Talang Alai">
+      <div class="brand-icon" aria-hidden="true"><i class="fas fa-mountain-city"></i></div>
+      <div><div style="font-size:0.65rem;opacity:0.6;font-weight:400;">Website Resmi</div>Desa Talang Alai</div>
+    </a>
+    <div class="d-flex align-items-center gap-2 order-lg-last">
+      <button class="dark-toggle" id="darkToggle" aria-label="Toggle dark mode"><i class="fas fa-moon"></i></button>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigasi">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+    </div>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav mx-auto gap-1">
+        <li class="nav-item"><a class="nav-link" href="#beranda">Beranda</a></li>
+        <li class="nav-item"><a class="nav-link" href="#profil">Profil Desa</a></li>
+        <li class="nav-item"><a class="nav-link" href="#statistik">Statistik</a></li>
+        <li class="nav-item"><a class="nav-link" href="#dusun">Dusun</a></li>
+        <li class="nav-item"><a class="nav-link" href="#budaya">Budaya</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="beranda" aria-labelledby="heroTitle">
+  <div class="hero-overlay"></div>
+  <div class="container hero-content">
+    <div class="row justify-content-start">
+      <div class="col-lg-8">
+        <div class="hero-badge" data-aos="fade-down">
+          <i class="fas fa-map-marker-alt"></i> Bengkulu, Indonesia
+        </div>
+        <h1 id="heroTitle" data-aos="fade-up" data-aos-delay="100">
+          Selamat Datang di<br><span>Website Resmi</span><br>Desa Talang Alai
+        </h1>
+        <p data-aos="fade-up" data-aos-delay="200">
+          Desa yang Maju, Mandiri, Berbudaya, dan Berkelanjutan
+        </p>
+        <div class="hero-badge" data-aos="fade-up" data-aos-delay="250" style="margin-top:0.5rem;font-size:0.82rem;background:rgba(255,255,255,0.15);backdrop-filter:blur(6px);">
+          <i class="fas fa-user-tie me-1"></i> Kepala Desa: <strong>Iriaman, S.Sos.</strong>
+        </div>
+        <div class="hero-btns" data-aos="fade-up" data-aos-delay="300">
+          <a href="#profil" class="btn-hero-primary"><i class="fas fa-compass me-2"></i>Jelajahi Desa</a>
+          <a href="#kontak" class="btn-hero-secondary"><i class="fas fa-envelope me-2"></i>Hubungi Kami</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll" aria-hidden="true"><i class="fas fa-chevron-down"></i></div>
+</section>
+
+<!-- STATS MINI -->
+<div class="container stats-mini">
+  <div class="row g-3">
+    <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="0">
+      <div class="stat-mini-card">
+        <div class="icon"><i class="fas fa-users"></i></div>
+        <div class="number" data-count="1305">0</div>
+        <div class="label">Total Penduduk</div>
+      </div>
+    </div>
+    <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="100">
+      <div class="stat-mini-card">
+        <div class="icon"><i class="fas fa-home"></i></div>
+        <div class="number" data-count="401">0</div>
+        <div class="label">Kepala Keluarga</div>
+      </div>
+    </div>
+    <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="200">
+      <div class="stat-mini-card">
+        <div class="icon"><i class="fas fa-map"></i></div>
+        <div class="number">884,56</div>
+        <div class="label">Luas Wilayah (Ha)</div>
+      </div>
+    </div>
+    <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="300">
+      <div class="stat-mini-card">
+        <div class="icon"><i class="fas fa-building"></i></div>
+        <div class="number" data-count="5">0</div>
+        <div class="label">Jumlah Dusun</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PROFIL DESA -->
+<section id="profil" class="section-alt" aria-labelledby="profilTitle">
+  <div class="container">
+    <div class="row justify-content-center mb-5">
+      <div class="col-lg-7 text-center" data-aos="fade-up">
+        <span class="section-badge"><i class="fas fa-scroll me-1"></i>Profil</span>
+        <h2 class="section-title" id="profilTitle">Profil <span>Desa</span></h2>
+        <div class="divider mx-auto"></div>
+        <p class="section-desc mx-auto">Mengenal lebih dekat Desa Talang Alai, sejarah, dan data wilayah kami.</p>
+      </div>
+    </div>
+    <div class="row g-4">
+      <div class="col-12" data-aos="fade-up">
+        <div class="profil-card">
+          <h4><i class="fas fa-book-open"></i> Sejarah Desa</h4>
+          <p style="color:var(--gray);font-size:0.9rem;line-height:1.9;">
+            Desa Talang Alai terletak membentang dari barat ke timur dengan luas <strong>884,56 Hektar</strong> dan dibelah oleh <em>Sungai Sindur</em> yang kaya dengan bebatuan dan tanah liat yang dinamakan <em>tanah priuk</em>. Desa Talang Alai beriklim tropis dengan mata pencaharian penduduk mayoritas di bidang perkebunan.
+          </p>
+          <p style="color:var(--gray);font-size:0.9rem;line-height:1.9;">
+            Penduduk asli pribumi yang dulunya hanya berjumlah <strong>20 KK</strong> dan terdiri dari <strong>91 jiwa</strong>, pada Tahun <strong>1971</strong> diresmikan menjadi <em>Dusun Tungku Tiga</em> yang dipimpin oleh seorang Depati. Depati pertama bernama <strong>Ali Dira</strong>, Depati Kedua <strong>Sabhana</strong>, dan Depati Ketiga <strong>Jahudın</strong>.
+          </p>
+          <p style="color:var(--gray);font-size:0.9rem;line-height:1.9;">
+            Pada Tahun <strong>1983</strong>, dusun ini menjadi Desa Definitif yang diberi nama <strong>Desa Talang Alai</strong> dan dipimpin oleh seorang Kepala Desa. Kepala Desa pertama di Desa Talang Alai adalah <strong>A. Kasir</strong>.
+          </p>
+          <p style="color:var(--gray);font-size:0.9rem;line-height:1.9;">
+            Pada Tahun <strong>1984</strong>, Desa Talang Alai kedatangan warga baru dari wilayah PIR Plasma yang berjumlah <strong>150 KK</strong> dengan jumlah jiwa pada saat itu <strong>700 jiwa</strong>. Pada Tahun <strong>2007</strong>, warga yang tergabung dalam <em>Dusun Sepaket</em> yang berjumlah <strong>75 KK</strong> dari <strong>300 jiwa</strong> bergabung ke dalam satu wilayah Desa Talang Alai. Dengan terus bertambahnya pendatang dan bertambahnya angka kelahiran, maka pada Tahun <strong>2018</strong> penduduk Desa Talang Alai berjumlah <strong>367 KK</strong> dan <strong>1.243 jiwa</strong>.
+          </p>
+          <div class="mt-3 p-3" style="background:var(--accent2);border-radius:var(--radius-sm);">
+            <p class="mb-2" style="font-weight:700;color:var(--primary);font-size:0.9rem;"><i class="fas fa-map me-2"></i>Batas-Batas Wilayah Desa:</p>
+            <div class="row g-2">
+              <div class="col-sm-6"><small style="color:var(--dark);"><i class="fas fa-arrow-up me-1" style="color:var(--primary);"></i><strong>Utara:</strong> Desa Talang Sebaris</small></div>
+              <div class="col-sm-6"><small style="color:var(--dark);"><i class="fas fa-arrow-right me-1" style="color:var(--primary);"></i><strong>Timur:</strong> Desa Gunung Agung</small></div>
+              <div class="col-sm-6"><small style="color:var(--dark);"><i class="fas fa-arrow-down me-1" style="color:var(--primary);"></i><strong>Selatan:</strong> Desa Pedang Pelasan</small></div>
+              <div class="col-sm-6"><small style="color:var(--dark);"><i class="fas fa-arrow-left me-1" style="color:var(--primary);"></i><strong>Barat:</strong> Desa Lubuk Gilang</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6" data-aos="fade-left" data-aos-delay="100">
+        <div class="profil-card d-flex flex-column justify-content-center">
+          <h4><i class="fas fa-info-circle"></i> Data Wilayah</h4>
+          <table class="info-desa-table">
+            <tr><td>Luas Wilayah</td><td>884,56 Hektar</td></tr>
+            <tr><td>Provinsi</td><td>Bengkulu</td></tr>
+            <tr><td>Kabupaten</td><td>Seluma</td></tr>
+            <tr><td>Kecamatan</td><td>Air Periukan</td></tr>
+            <tr><td>Kode Pos</td><td>38881</td></tr>
+            <tr><td>Jumlah Dusun</td><td>5 Dusun</td></tr>
+            <tr><td>Kepala Desa</td><td><strong>Iriaman, S.Sos.</strong></td></tr>
+          </table>
+        </div>
+      </div>
+      <div class="col-lg-6" data-aos="fade-right" data-aos-delay="150">
+        <div class="profil-card p-2 overflow-hidden d-flex align-items-center justify-content-center" style="min-height: 330px;">
+          <img src="assets/images/kantor-desa.jpeg" alt="Kantor Desa Talang Alai" class="w-100 h-100" style="border-radius:calc(var(--radius) - 6px);object-fit:cover;max-height:330px;" loading="lazy" />
+        </div>
+      </div>
+      <div class="col-12" data-aos="fade-up" data-aos-delay="200">
+        <div class="profil-card">
+          <h4><i class="fas fa-sitemap"></i> Struktur Organisasi Desa</h4>
+          <div style="border-radius:var(--radius-sm);overflow:hidden;margin-top:1rem;">
+            <img src="assets/images/struktur.jpeg" alt="Struktur Organisasi Desa Talang Alai" class="w-100" style="display:block;max-height:600px;object-fit:contain;background:var(--gray-light);" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATISTIK -->
+<section id="statistik" aria-labelledby="statTitle">
+  <div class="container">
+    <div class="row justify-content-center mb-5">
+      <div class="col-lg-7 text-center" data-aos="fade-up">
+        <span class="section-badge"><i class="fas fa-chart-bar me-1"></i>Data</span>
+        <h2 class="section-title" id="statTitle">Statistik <span>Penduduk</span></h2>
+        <div class="divider mx-auto"></div>
+        <p class="section-desc mx-auto">Data kependudukan Desa Talang Alai yang diperbarui secara berkala.</p>
+      </div>
+    </div>
+    <!-- Counter Besar -->
+    <div class="row g-4 mb-4">
+      <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="0">
+        <div class="stat-big-card">
+          <div class="number" data-count="1305">0</div>
+          <div class="label"><i class="fas fa-users me-1"></i>Total Jiwa</div>
+        </div>
+      </div>
+      <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="100">
+        <div class="stat-big-card" style="background:linear-gradient(135deg,#1565C0,#1976D2);">
+          <div class="number" data-count="665">0</div>
+          <div class="label"><i class="fas fa-mars me-1"></i>Laki-laki</div>
+        </div>
+      </div>
+      <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="200">
+        <div class="stat-big-card" style="background:linear-gradient(135deg,#AD1457,#E91E63);">
+          <div class="number" data-count="640">0</div>
+          <div class="label"><i class="fas fa-venus me-1"></i>Perempuan</div>
+        </div>
+      </div>
+      <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="300">
+        <div class="stat-big-card" style="background:linear-gradient(135deg,var(--secondary-dark),var(--secondary));">
+          <div class="number" data-count="401">0</div>
+          <div class="label"><i class="fas fa-home me-1"></i>KK</div>
+        </div>
+      </div>
+    </div>
+    <div class="row g-4 mb-4">
+      <div class="col-12" data-aos="fade-up">
+        <div class="chart-wrap text-center">
+          <h5><i class="fas fa-venus-mars me-2" style="color:var(--primary);"></i>Rasio Jenis Kelamin</h5>
+          <div style="max-width:320px;margin:auto;"><canvas id="chartGender"></canvas></div>
+        </div>
+      </div>
+    </div>
+    <!-- Agama -->
+    <div class="row g-4 align-items-center">
+      <div class="col-lg-6" data-aos="fade-right">
+        <div class="chart-wrap text-center">
+          <h5><i class="fas fa-place-of-worship me-2" style="color:var(--primary);"></i>Komposisi Agama</h5>
+          <div style="max-width:280px;margin:auto;"><canvas id="chartAgama"></canvas></div>
+        </div>
+      </div>
+      <div class="col-lg-6" data-aos="fade-left">
+        <div class="row g-3">
+          <div class="col-12">
+            <div class="agama-card">
+              <div class="agama-icon" style="background:#E8F5E9;color:#2E7D32;"><i class="fas fa-mosque"></i></div>
+              <div class="flex-grow-1">
+                <div class="d-flex justify-content-between align-items-baseline mb-1">
+                  <h6 class="mb-0" style="font-weight:700;">Islam</h6>
+                  <span class="badge bg-success" style="font-size:0.75rem;">98%</span>
+                </div>
+                <div style="font-size:1.6rem;font-weight:800;color:var(--primary);" data-count="1279">0</div>
+                <small style="color:var(--gray);">jiwa &mdash; mayoritas penduduk</small>
+              </div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="agama-card">
+              <div class="agama-icon" style="background:#FFF8E1;color:#F9A825;"><i class="fas fa-church"></i></div>
+              <div class="flex-grow-1">
+                <div class="d-flex justify-content-between align-items-baseline mb-1">
+                  <h6 class="mb-0" style="font-weight:700;">Non-Muslim</h6>
+                  <span class="badge bg-warning text-dark" style="font-size:0.75rem;">2%</span>
+                </div>
+                <div style="font-size:1.6rem;font-weight:800;color:#F9A825;" data-count="26">0</div>
+                <small style="color:var(--gray);">jiwa &mdash; minoritas penduduk</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DUSUN -->
+<section id="dusun" class="section-alt" aria-labelledby="dusunTitle">
+  <div class="container">
+    <div class="row justify-content-center mb-5">
+      <div class="col-lg-7 text-center" data-aos="fade-up">
+        <span class="section-badge"><i class="fas fa-map-signs me-1"></i>Wilayah</span>
+        <h2 class="section-title" id="dusunTitle">Data <span>Dusun</span></h2>
+        <div class="divider mx-auto"></div>
+        <p class="section-desc mx-auto">Desa Talang Alai terdiri dari 5 dusun yang masing-masing dipimpin oleh seorang Kepala Dusun.</p>
+      </div>
+    </div>
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+        <div class="dusun-card">
+          <div class="dusun-card-header">
+            <div class="dusun-num">I</div>
+            <div><div style="font-weight:700;font-size:1.05rem;">Dusun I</div><div style="font-size:0.78rem;opacity:0.8;">Desa Talang Alai</div></div>
+          </div>
+          <div class="dusun-card-body">
+            <div class="dusun-info">
+              <div class="dusun-info-item"><i class="fas fa-user-tie"></i><span>Kepala Dusun: <strong>Ali Bahmada</strong></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="dusun-card">
+          <div class="dusun-card-header">
+            <div class="dusun-num">II</div>
+            <div><div style="font-weight:700;font-size:1.05rem;">Dusun II</div><div style="font-size:0.78rem;opacity:0.8;">Desa Talang Alai</div></div>
+          </div>
+          <div class="dusun-card-body">
+            <div class="dusun-info">
+              <div class="dusun-info-item"><i class="fas fa-user-tie"></i><span>Kepala Dusun: <strong>Eva Suci Hartanti</strong></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="dusun-card">
+          <div class="dusun-card-header">
+            <div class="dusun-num">III</div>
+            <div><div style="font-weight:700;font-size:1.05rem;">Dusun III</div><div style="font-size:0.78rem;opacity:0.8;">Desa Talang Alai</div></div>
+          </div>
+          <div class="dusun-card-body">
+            <div class="dusun-info">
+              <div class="dusun-info-item"><i class="fas fa-user-tie"></i><span>Kepala Dusun: <strong>Hafidin Soleh</strong></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+        <div class="dusun-card">
+          <div class="dusun-card-header">
+            <div class="dusun-num">IV</div>
+            <div><div style="font-weight:700;font-size:1.05rem;">Dusun IV</div><div style="font-size:0.78rem;opacity:0.8;">Desa Talang Alai</div></div>
+          </div>
+          <div class="dusun-card-body">
+            <div class="dusun-info">
+              <div class="dusun-info-item"><i class="fas fa-user-tie"></i><span>Kepala Dusun: <strong>Rengki Sapwan</strong></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="400">
+        <div class="dusun-card">
+          <div class="dusun-card-header">
+            <div class="dusun-num">V</div>
+            <div><div style="font-weight:700;font-size:1.05rem;">Dusun V</div><div style="font-size:0.78rem;opacity:0.8;">Desa Talang Alai</div></div>
+          </div>
+          <div class="dusun-card-body">
+            <div class="dusun-info">
+              <div class="dusun-info-item"><i class="fas fa-user-tie"></i><span>Kepala Dusun: <strong>Gunawan</strong></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BUDAYA -->
+<section id="budaya" aria-labelledby="budayaTitle">
+  <div class="container">
+    <div class="row justify-content-center mb-5">
+      <div class="col-lg-7 text-center" data-aos="fade-up">
+        <span class="section-badge"><i class="fas fa-theater-masks me-1"></i>Tradisi</span>
+        <h2 class="section-title" id="budayaTitle">Budaya <span>Desa</span></h2>
+        <div class="divider mx-auto"></div>
+        <p class="section-desc mx-auto">Warisan budaya dan tradisi leluhur yang terus dijaga dan dilestarikan oleh masyarakat Desa Talang Alai.</p>
+      </div>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-6" data-aos="fade-right">
+        <div class="budaya-card">
+          <div class="budaya-img-wrap">
+            <img src="assets/images/budaya-sekujang.png" alt="Tradisi Sekujang Desa Talang Alai" class="budaya-img" loading="lazy" />
+          </div>
+          <div class="budaya-body">
+            <span class="budaya-badge"><i class="fas fa-music me-1"></i>Seni Pertunjukan</span>
+            <h3>Sekujang</h3>
+            <p>Sekujang adalah tradisi seni pertunjukan khas masyarakat Desa Talang Alai yang telah diwariskan secara turun-temurun. Pertunjukan ini menampilkan atraksi budaya yang memadukan unsur seni, musik tradisional, dan nilai-nilai kearifan lokal. Sekujang biasanya dilaksanakan untuk merayakan Hari Raya Idul Fitri.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6" data-aos="fade-left">
+        <div class="budaya-card">
+          <div class="budaya-img-wrap">
+            <img src="assets/images/budaya-pernikahan.png" alt="Tradisi Serapal Lanam - Pernikahan Adat" class="budaya-img" loading="lazy" />
+          </div>
+          <div class="budaya-body">
+            <span class="budaya-badge"><i class="fas fa-heart me-1"></i>Tradisi Pernikahan</span>
+            <h3>Serapal Lanam</h3>
+            <p>Serapal Lanam merupakan tradisi pernikahan adat yang masih dijaga kelestariannya oleh masyarakat Desa Talang Alai. Tradisi ini melibatkan serangkaian ritual adat yang kaya makna, mulai dari proses lamaran hingga resepsi pernikahan. Setiap tahapan memiliki simbolisme mendalam yang mencerminkan nilai gotong royong dan kebersamaan masyarakat.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PETA -->
+<section class="section-alt" aria-labelledby="petaTitle">
+  <div class="container">
+    <div class="row justify-content-center mb-5">
+      <div class="col-lg-7 text-center" data-aos="fade-up">
+        <span class="section-badge"><i class="fas fa-map-marker-alt me-1"></i>Lokasi</span>
+        <h2 class="section-title" id="petaTitle">Peta <span>Desa</span></h2>
+        <div class="divider mx-auto"></div>
+        <p class="section-desc mx-auto">Lokasi Desa Talang Alai, Provinsi Bengkulu, Indonesia.</p>
+      </div>
+    </div>
+    <div data-aos="zoom-in">
+      <div id="map" role="application" aria-label="Peta lokasi Desa Talang Alai"></div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer role="contentinfo">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4 col-md-6">
+        <div class="footer-logo">
+          <div class="brand-icon"><i class="fas fa-mountain-city"></i></div>
+          <div>Desa Talang Alai<div style="font-size:0.7rem;opacity:0.7;font-weight:400;">Website Resmi</div></div>
+        </div>
+        <p>Desa yang Maju, Mandiri, Berbudaya, dan Berkelanjutan demi Kesejahteraan Masyarakat Berkeadilan.</p>
+        <div class="social-links mt-3">
+          <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="#" class="social-link" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-6 col-6">
+        <h6>Menu</h6>
+        <ul>
+          <li><a href="#beranda"><i class="fas fa-chevron-right"></i> Beranda</a></li>
+          <li><a href="#profil"><i class="fas fa-chevron-right"></i> Profil Desa</a></li>
+          <li><a href="#statistik"><i class="fas fa-chevron-right"></i> Statistik</a></li>
+          <li><a href="#dusun"><i class="fas fa-chevron-right"></i> Dusun</a></li>
+          <li><a href="#budaya"><i class="fas fa-chevron-right"></i> Budaya</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-md-6 col-6">
+        <h6>Lainnya</h6>
+        <ul>
+          <li><a href="#budaya"><i class="fas fa-chevron-right"></i> Budaya</a></li>
+          <li><a href="#dusun"><i class="fas fa-chevron-right"></i> Dusun</a></li>
+          <li><a href="#statistik"><i class="fas fa-chevron-right"></i> Statistik</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4 col-md-6">
+        <h6>Kontak</h6>
+        <ul>
+          <li style="color:rgba(255,255,255,0.75);font-size:0.88rem;margin-bottom:8px;display:flex;gap:10px;align-items:flex-start;">
+            <i class="fas fa-map-marker-alt" style="color:#A5D6A7;margin-top:3px;"></i>
+            2FR6+C6P, Talang Alai, Kec. Air Periukan, Kabupaten Seluma, Bengkulu 38881
+          </li>
+          <li style="color:rgba(255,255,255,0.75);font-size:0.88rem;margin-bottom:8px;display:flex;gap:10px;align-items:center;">
+            <i class="fas fa-phone" style="color:#A5D6A7;"></i>
+            -
+          </li>
+          <li style="color:rgba(255,255,255,0.75);font-size:0.88rem;margin-bottom:8px;display:flex;gap:10px;align-items:center;">
+            <i class="fas fa-envelope" style="color:#A5D6A7;"></i>
+            desatalangalaii@gmail.com
+          </li>
+          <li style="color:rgba(255,255,255,0.75);font-size:0.88rem;display:flex;gap:10px;align-items:center;">
+            <i class="fas fa-clock" style="color:#A5D6A7;"></i>
+            Selasa 08.00–12.00 WIB
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <p style="margin:0;">&copy; 2025 Pemerintah Desa Talang Alai. Hak Cipta Dilindungi. Dibuat dengan <i class="fas fa-heart" style="color:#ef5350;"></i> untuk kemajuan desa.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- SCROLL TO TOP -->
+<button id="scrollTop" aria-label="Scroll ke atas"><i class="fas fa-chevron-up"></i></button>
+
+<!-- SCRIPTS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="assets/js/main.js"></script>
+
+</body>
+</html>
